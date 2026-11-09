@@ -1,0 +1,73 @@
+- !<AssetImportMetadata/6e50f9d7-4149-4136-bd58-8cd5e37bd08b>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> e0b790de-802b-453e-89fc-c69dd018143c
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> e0b790de-802b-453e-89fc-c69dd018143c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 73620b87-0629-49ad-882b-9ccb749f9520
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/73620b87-0629-49ad-882b-9ccb749f9520>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: 1b0f1de4-8e44-40da-ad99-8d5d99e233a9
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    againButton: false
+    chestTarget: false
+    cueText: false
+    micButton: false
+    noButton: false
+    practiceText: false
+    promptText: false
+    rateText: false
+    ring: false
+    yesButton: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - yesButton: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      noButton: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      chestTarget: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      micButton: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      againButton: !<MappingBased.AssignableType_5> 00000000-0000-0000-0000-000000000000
+      practiceText: !<reference.Text3D> 00000000-0000-0000-0000-000000000000
+      promptText: !<reference.Text3D> 00000000-0000-0000-0000-000000000000
+      rateText: !<reference.Text3D> 00000000-0000-0000-0000-000000000000
+      cueText: !<reference.Text3D> 00000000-0000-0000-0000-000000000000
+      ring: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType_1 yesButton
+    - // @input AssignableType_2 noButton
+    - // @input AssignableType_3 chestTarget
+    - // @input AssignableType_4 micButton
+    - // @input AssignableType_5 againButton
+    - // @input Component.Text3D practiceText
+    - // @input Component.Text3D promptText
+    - // @input Component.Text3D rateText
+    - // @input Component.Text3D cueText
+    - // @input SceneObject ring
