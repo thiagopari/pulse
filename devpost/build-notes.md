@@ -19,7 +19,7 @@ Read this together with `devpost/design-brief.md`. Where the two differ, the bri
 - **Device:** read `SIK.HandInputData.getHand("left"/"right").wrist.position`, average both wrists' y, smooth it (EMA α 0.4).
   - A press is a fall of more than 3 cm followed by a rise of more than 2 cm (hysteresis).
   - Peak-to-trough gives the depth.
-  - Add a `ponytail:` comment: the thresholds need tuning on real glasses.
+  - Add a `limit:` comment: the thresholds need tuning on real glasses.
 - **Rate** = 60000 / the mean of the last 4 press intervals (ms).
 - **Label:**
   - FASTER under 100
